@@ -1,9 +1,45 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T01:28:24+00:00",
-  "lastSuccessAt": "2026-12-04T01:28:24+00:00",
+  "generatedAt": "2026-12-05T08:23:58+00:00",
+  "lastSuccessAt": "2026-12-05T08:23:58+00:00",
   "scope": "搜索引擎公开检索与TrendRadar/网页来源监测；名录条目单列为待补证线索，未经过人工案例认定",
   "sourceSuggestions": [
+    {
+      "id": "suggest-ea955325db65",
+      "status": "needs-adapter",
+      "reason": "已发现相关原文，尚未验证可持续采集入口。",
+      "evidenceUrl": "https://m.163.com/dy/article/L3DEP98I05129QAF.html",
+      "evidenceTitle": "全国十大成功避险案例中的广东作为：在滑坡、塌陷前转移多人_手机网易网",
+      "source": {
+        "id": "suggest-ea955325db65",
+        "name": "手机网易网",
+        "publisher": "手机网易网",
+        "category": "地方媒体",
+        "type": "article",
+        "url": "https://m.163.com/dy/article/L3DEP98I05129QAF.html",
+        "province": "广东",
+        "enabled": false,
+        "pendingAdapter": true
+      }
+    },
+    {
+      "id": "suggest-1b6a55bf359c",
+      "status": "needs-adapter",
+      "reason": "已发现相关原文，尚未验证可持续采集入口。",
+      "evidenceUrl": "https://www.sohu.com/a/1110440595_121123856",
+      "evidenceTitle": "环环相扣守底线 精准施策护生命——看四川省如何健全地质灾害避险转移全流程管理机制",
+      "source": {
+        "id": "suggest-1b6a55bf359c",
+        "name": "搜狐",
+        "publisher": "搜狐",
+        "category": "地方媒体",
+        "type": "article",
+        "url": "https://www.sohu.com/a/1110440595_121123856",
+        "province": "全国",
+        "enabled": false,
+        "pendingAdapter": true
+      }
+    },
     {
       "id": "suggest-5e9861f73821",
       "status": "ready",
@@ -26,24 +62,6 @@
       }
     },
     {
-      "id": "suggest-04cfa7232fee",
-      "status": "needs-adapter",
-      "reason": "已发现相关原文，尚未验证可持续采集入口。",
-      "evidenceUrl": "https://www.hunantoday.cn/news/xhn/202610/33990678.html",
-      "evidenceTitle": "湖南2026年度“十大典型转移避险避灾案例” 正式发布，桑植上河溪入选",
-      "source": {
-        "id": "suggest-04cfa7232fee",
-        "name": "新湖南",
-        "publisher": "新湖南",
-        "category": "地方媒体",
-        "type": "article",
-        "url": "https://www.hunantoday.cn/news/xhn/202610/33990678.html",
-        "province": "湖南",
-        "enabled": false,
-        "pendingAdapter": true
-      }
-    },
-    {
       "id": "suggest-4d1e12d94386",
       "status": "ready",
       "reason": "已访问报道所属栏目，并验证栏目链接可提取正文，可持续监测。",
@@ -61,27 +79,6 @@
         "pendingAdapter": false,
         "allowedHosts": [
           "www.mem.gov.cn"
-        ]
-      }
-    },
-    {
-      "id": "suggest-91702de2ea4f",
-      "status": "ready",
-      "reason": "已访问报道所属栏目，并验证栏目链接可提取正文，可持续监测。",
-      "evidenceUrl": "https://zrzy.guizhou.gov.cn/wzgb/xwzx/sxdt/202605/t20260520_90194790.html",
-      "evidenceTitle": "贵州印江成功避让一起滑坡灾害   46户56人提前转移实现“零伤亡”",
-      "source": {
-        "id": "suggest-91702de2ea4f",
-        "name": "贵州省自然资源厅",
-        "publisher": "贵州省自然资源厅",
-        "category": "官方网站",
-        "type": "listing",
-        "url": "https://zrzy.guizhou.gov.cn/wzgb/xwzx/sxdt/",
-        "province": "贵州",
-        "enabled": true,
-        "pendingAdapter": false,
-        "allowedHosts": [
-          "zrzy.guizhou.gov.cn"
         ]
       }
     }
@@ -704,7 +701,7 @@
       "publisher": "www.mem.gov.cn（发布主体待核验）",
       "sourceCredit": "",
       "sourceId": "web-discovery",
-      "capturedAt": "2026-12-04T01:27:47+00:00",
+      "capturedAt": "2026-12-05T08:23:21+00:00",
       "id": "live-4efc384505fd7fc0",
       "reportTitle": "“走了走了，莫等干部来敲”——四川转移避险点群众宣传试点一年间",
       "summary": "日，四川暴雨、山洪、地质灾害“三警齐发”。\n应急管理部当日针对四川启动国家地质灾害四级应急响应。",
@@ -748,7 +745,7 @@
       "publisher": "m.163.com（发布主体待核验）",
       "sourceCredit": "",
       "sourceId": "web-discovery",
-      "capturedAt": "2026-11-15T07:08:10+00:00",
+      "capturedAt": "2026-12-05T08:23:15+00:00",
       "id": "live-742d7be5b3f23b93",
       "reportTitle": "全国十大成功避险案例中的广东作为：在滑坡、塌陷前转移多人_手机网易网",
       "summary": "全国十大成功避险案例中的广东作为：在滑坡、塌陷前转移多人\n2026-08-03 11:24",
@@ -1009,7 +1006,7 @@
       "publisher": "zrzy.guizhou.gov.cn（发布主体待核验）",
       "sourceCredit": "",
       "sourceId": "web-discovery",
-      "capturedAt": "2026-12-04T01:27:41+00:00",
+      "capturedAt": "2026-12-05T08:23:21+00:00",
       "id": "live-5a0c82fa65e4d06d",
       "reportTitle": "9起成功案例！2025年贵州省地质灾害避让实践带给我们的启示",
       "summary": "2025年5至7月，贵州多地遭遇强降雨天气，引发多起地质灾害。\n得益于各级部门的精准预警、果断处置以及群众的积极配合，成功避让了多起灾害，最大限度保障了人民群众的生命财产安全。",
@@ -1488,7 +1485,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-f6f5c817755e38e5",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年7月1日19时，受持续强降雨影响，湖南省岳阳市平江县童市镇芭蕉村新屋组发生大面积山体滑坡，方量达200万立方米，属于大型土岩混合滑坡。\n滑坡前缘的11户房屋全部被掩埋，滑坡体堆积在沟道内，形成了水体方量达5万立方米的堰塞湖，导致7户房屋被淹、道路中断、河道堵塞，电力、通信等基础设施损毁严重。",
@@ -1532,7 +1529,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-dff68162462d0011",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年6月16日1时30分，福建省南平市松溪县茶平乡吴山头村发生山体滑坡，规模约5万立方米，造成28栋房屋倒塌或损毁。\n因提前两天将村民转移避险，未造成人员伤亡。",
@@ -1576,7 +1573,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-c1b55d3a29d5dd2b",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年6月15日19时30分左右，广西壮族自治区百色市德保县敬德镇暮洞村曲江屯、根梅屯、堂洞屯（三屯同位于一处冲沟口处）发生一起泥石流地质灾害。\n灾害发生前，当地政府组织紧急撤离，受威胁的18人实现成功避险。",
@@ -1620,7 +1617,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-b38451b6f2bf7f90",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "受持续强降雨影响，2024年7月11日3时27分，四川省万源市罗文镇团堡梁村解放湾组改板湾发生高位岩质滑坡，造成33户173间房屋严重受损、3户16间房屋被掩埋，两条通村水泥路损毁600米，输电线路铁塔1座受损。\n因提前避险转移受威胁住户22户34人，确保了当地群众生命安全。",
@@ -1664,7 +1661,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-8c50b4eb0ac1c244",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年7月10日11时，湖北省秭归县沙镇溪镇三星店村香山路张家红屋场发生滑坡，造成香山路损毁342米、张家红房屋滑动20余米，因提前避险撤离74户206人并封闭道路，无人员伤亡，避免直接及间接经济损失约5000万元。\n沙镇溪镇后方区域（包含张家红屋场滑坡区）被划分为极高风险区后，秭归县自然资源和规划局及沙镇溪镇人民政府依据风险区防控建议对该风险区居民进行地质灾害宣传和培训，并安排专人定期对该风险区进行巡查监测。",
@@ -1708,7 +1705,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-7bb5bca42378b9d9",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年9月9日22时30分，受连续强降雨天气影响，云南省河口县河口镇南屏社区子丫小组地质灾害隐患点突发滑坡，造成居民房屋36户79 间受损。\n由于受威胁群众36户74人提前转移避险，未造成人员伤亡。",
@@ -1752,7 +1749,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-64ee4f5197a7dca8",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年8月12日凌晨，陕西省岚皋县城关镇四坪社区王家湾发生滑坡，导致一栋2层4间房的民房被完全冲垮掩埋，另1栋3层楼房与6层楼房的房屋背部被滑土半包围。\n因受威胁人员提前撤离，实现成功避险。",
@@ -1796,7 +1793,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-549854da1903b42c",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年7月5日22时至6日凌晨，受持续强降雨影响，西藏自治区定日县绒辖乡邦色沟暴发泥石流灾害，导致通往绒辖乡政府驻地道路交通、电力、通信等中断，公路路基、桥梁、涵洞等设施不同程度受损，得益于及时预警和提前转移群众，未造成人员伤亡。\n2024年7月，位于喜马拉雅山脉南坡的定日县绒辖乡出现持续降雨天气，7月2日~5日，持续3天的强降雨引起了群测群防员和沟口居民的警惕，发现沟内水流断流等异常后，第一时间反映上报。",
@@ -1840,7 +1837,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-1a46974b0ff95e6f",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年6月28日凌晨，受强降雨影响，重庆市武隆区长坝镇鹅冠村叶家堡组长田坎滑坡发生灾情，造成坡体上3 栋房屋损毁，直接经济损失约 120万元。\n因提前撤离受威胁居民32户55人，未造成人员伤亡。",
@@ -1884,7 +1881,7 @@
       "publisher": "中国地质调查局（来源：中国自然资源报）",
       "sourceCredit": "中国自然资源报",
       "sourceId": "cgs-2024-cases",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-1656438993941dd5",
       "reportTitle": "2024年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "2024年7月25日8时20分，四川省乐山市沙湾区牛石镇朝山村3组红岩凼附近山体发生大规模滑坡，形成链式灾害，造成5户村民房屋倒塌，10户民房及1处养猪场房屋受损。\n由于巡查人员发现险情及时，提前疏散转移33户77人，成功避免15户35人因灾伤亡，避免直接经济损失50 万元。",
@@ -1928,7 +1925,7 @@
       "publisher": "中华人民共和国应急管理部",
       "sourceCredit": "",
       "sourceId": "mem-xian",
-      "capturedAt": "2026-12-04T01:26:59+00:00",
+      "capturedAt": "2026-12-05T08:22:49+00:00",
       "id": "live-5fd06988d6aa1077",
       "reportTitle": "陕西西安提前成功预警崩塌事故 人员安全撤离",
       "summary": "2月23日10时57分，\n西安市地质灾害监测预警信息平台发出报警，安装于西安市临潼区斜口镇白杨树村的地质灾害监测仪器设备传输回的监测数据异常，疑似现场地表发生变形，分析判断有发生崩塌事故的险情征兆。",
@@ -2880,7 +2877,7 @@
       "publisher": "www.sohu.com（发布主体待核验）",
       "sourceCredit": "",
       "sourceId": "web-discovery",
-      "capturedAt": "2026-12-04T01:27:05+00:00",
+      "capturedAt": "2026-12-05T08:23:10+00:00",
       "id": "live-5672a740729de82b",
       "reportTitle": "2025年度全国地质灾害成功避险十大典型案例揭晓",
       "summary": "今天是第18个全国防灾减灾日，自然资源部地质勘查管理司公布了2025年度全国地质灾害成功避险十大典型案例，以期助力各地从案例中学习经验、查找不足，巩固提升基层防灾减灾能力与实效。\n（案例按省级行政区划排序）",
@@ -2924,7 +2921,7 @@
       "publisher": "www.sohu.com（发布主体待核验）",
       "sourceCredit": "",
       "sourceId": "web-discovery",
-      "capturedAt": "2026-12-02T22:00:59+00:00",
+      "capturedAt": "2026-12-05T08:23:37+00:00",
       "id": "live-55a351357354a6a8",
       "reportTitle": "自然资源部通报表扬1至7月全国地质灾害成功避险案例",
       "summary": "近日，自然资源部办公厅印发通知，通报表扬2026年1至7月全国各地370起地质灾害成功避险案例，云南省马关县大新寨村委会石灰窑村滑坡成功避险等39个案例入选。\n通知指出，这些成功避险案例反映出基层防灾的共同经验：强化思想认识是避险成功的前提，要深刻认识地质灾害的动态性、隐蔽性、突发性、破坏性，牢固树立灾害风险意识，始终坚持极限思维，落实落细值班值守、巡查排查、监测预警、防御管控等各项责任。",
@@ -2957,7 +2954,8 @@
       ],
       "fingerprint": "b1e148b1699f8f0fd7f12e5cee4b969faee926d30ec0a84f3fcd5ba8705dbd81",
       "firstSeenAt": "2026-12-02T22:00:59+00:00",
-      "version": 1
+      "version": 1,
+      "history": []
     },
     {
       "title": "广东省地质灾害科学避险-小学课堂版本_哔哩哔哩_bilibili",
@@ -3194,6 +3192,49 @@
       "history": []
     },
     {
+      "title": "环环相扣守底线 精准施策护生命——看四川省如何健全地质灾害避险转移全流程管理机制",
+      "url": "https://www.sohu.com/a/1110440595_121123856",
+      "publishedAt": "",
+      "body": "赵蕾\n自贡市荣县地灾避险搬迁集中安置点\n今年4月26日9时50分左右，凉山州宁南县华弹镇水塘村发生一起滑坡，因巡查提前发现风险、预警发布及时，群众避险转移果断迅速，成功避免了21户34人可能因灾伤亡事件的发生。\n7月17日凌晨，甘孜藏族自治州泸定县德威镇安家湾村安家湾组高河坝发生一起山洪泥石流灾害，因提前预警、及时响应，22户93人成功避险。\n茂县叠溪镇石大关村，59岁的地质灾害监测员杨清发7月巡查时发现险情，第一时间上报预警。此后近两个月，省、州、县、镇四级联动发力，持续加密跟踪监测，同步扩面排查上下游2公里至6.5公里沿江沿线风险区域。9月16日，80万立方米山体轰然垮塌，而受威胁的255名群众、施工人员早已全部撤离安置，实现“大灾零伤亡”。该案例被自然资源部官网刊发推介，应急管理部通报表扬该案例为“专业监测与群测群防深度融合的优秀示范样本”。\n三个场景，一个指向：避险转移，关键在“转”，更在“闭环”。2026年1至7月，四川省避险转移受地质灾害威胁群众64.5万余人次，实现成功避险18起、避免218人可能因灾伤亡。数字背后，是一套从制度刚性到预警穿透、从安置温度到返回管控逐环扣紧的闭环机制在运转。\n展开全文\n制度闭环：把“谁来拍板”写进法规\n避险转移的“最后一公里”，难在果断。四川省从制度引领入手，推进法治化体系建设。2024年12月，《四川省防灾避险人员安全转移若干规定》出台，系统规范风险研判、动员撤离、临时安置、风险解除后有序返回全流程工作链条；2025年5月，《四川省地质灾害防治条例》出台，压实“省市县乡村组点”七级防灾责任，明确企业安全生产费用列支防灾避险转移经费等刚性要求。“《条例》对进一步提升我省地质灾害防治法治化、规范化、制度化水平，系统提升地质灾害综合防范能力，具有非常重要的里程碑意义。”四川省自然资源厅副厅长、机关党委书记谢安军表示。\n制度之下，全链条防灾责任被铆紧。四川省自然资源厅统一部署，县级自然资源主管部门指导乡镇人民政府（街道办事处），以村（社区）为单位，编制实用管用的避险转移预案，规划设置集中安置点，开展临灾避险宣传教育，每年至少组织1次综合演练。以1.6万余处隐患点和1.2万余处极高-高风险区为单元，县乡人民政府每年汛前修订完善防灾预案，明确转移触发条件、转移路线、安置点位。以泥石流沟域为单元，流域联动统一调度，提高避险转移效率。县级行业主管部门以在建工地、景区景点为重点领域，督促管理单位编制专项防灾应急预案，细化“转移谁、谁组织、何时转、转何处、不擅返、服务好”等环节，切实提升风险防范能力。\n底数清，才能对象明。县级自然资源主管部门统筹群测群防员、志愿者、驻守技术队伍力量，严格落实汛前“七查”、汛（雨）期“三查”、冬春季专项排查机制，每年常态化开展隐患点、风险区巡查排查，同步做好销号点位复核评估，动态校准风险台账。乡镇以村组为单位，滚动更新受威胁人员台账，实时掌握外出务工、就学、探亲暂住等人员信息，紧盯临时留宿、独居留守人员、自驾宿营人员等易漏管群众，为临灾快速组织转移避险筑牢根基。\n制度的生命力，在一次次实战中经受检验、彰显成效。2026年4月26日清晨，凉山州宁南县华弹镇水塘村支部书记、地质灾害监测员张举燕在常态化巡山排查中，敏锐发现古家湾子滑坡体出现拉裂、下错变形迹象。她第一时间上报险情，镇村闻险即动，迅速启动避险预案，仅用15分钟就将受威胁的21户34人全部转移至安全地带。当日9时50分许，约300万立方米坡体轰然下滑。该案例不仅被四川省政府办公厅通报表扬，还走进国新办中外记者见面会，向海内外记者展示了四川省地质灾害防治的基层实践。\n平武县虎牙乡占口河特大泥石流治理项目\n技防闭环：让预警追着人跑\n科技筑牢“早知道”的底气，人扛起“转得全”的担当。各市（州）压紧压实包保责任，聚焦老弱病残孕、独居留守等特殊群体，充分发挥党员干部、驻村干部、志愿者帮扶力量，逐一落实“一对一”帮扶责任人；同时赋予地灾监测员、网格员临灾临机处置权限，确保涉险群众应转尽转、早转快转。巴中市创新推行“院户联防”机制，以5户为单元推选防灾“明白人”，预警一旦触发，邻里互帮、就近联动，快速组织避险转移，织密邻里互助的防灾避险网。\n与此同时，2026年8月，四川省政府办公厅通报表扬18起成功避险典型案例，甘孜州泸定县德威镇安家湾村泥石流避险案例位列其中。7月17日凌晨，安家湾、长沙坝、庄子、加郡4个村突发泥石流，得益于预警响应迅速、平日演练扎实，受威胁群众按照避险流程有序撤离，22户93人全部提前转移，无一伤亡。\n转移路线准不准，直接决定避险效率高不高。四川省自然资源厅坚持“隐患点+风险区”双控管理，依托县域斜坡详查、乡镇精细化调查成果，编制重点乡镇、村（社区）地质灾害风险防御“一张图”。图上清晰标注隐患风险位置、预警等级及响应措施、避险转移通道、安置点位、防灾责任人、重点帮扶对象等关键信息，化繁为简、直观易懂，基层干部群众“一看就懂、一学就会”，真正实现一图统揽、责任清晰、避险精准。\n服务闭环：转得出去，更要住得下来、回得安全\n群众不愿转移，很多顾虑源于安置保障。县级人民政府统筹盘活村活动室、闲置校舍、养老机构等安全场所，科学划分住宿、餐饮、医疗、物资保障功能区，稳步推进“安全屋”标准化建设。巴中南江县等地，专门增设临时家禽寄养区、生活物资存放专区，兼顾群众生活保障与生产照料需求，让群众转移之后安心落脚。\n住下来，更要住得暖心。乡镇在安置期间落实专人管护，统筹做好生活供给、卫生防疫、心理疏导，建立安置点问题诉求收集、快速处置机制，重点关照老、幼、病、残等特殊群体，把贴心服务送到群众身边，持续增强转移群众的安全感与获得感。\n安置不是终点，安全返程，是避险闭环的最后一道关口。四川严格恪守“不安全、不返回”刚性准则。预警解除后，由乡镇、村（社区）监测员和技术支撑队伍联合开展隐患点、风险区、涉险房屋、返程路线安全复核评估，充分考量地灾滞后风险，严禁擅自回流危险区域，守住平安回家的底线。茂县叠溪镇滑坡处置中，当地同步落实干部“一对一”包保、卡点值守、回流劝返举措，把闭环链条扣紧压实。\n这套全链条服务闭环稳定运转，离不开资金保障与正向激励双向支撑。四川建立省、市、县三级共担补助机制，省级每年落实不低于1亿元避险转移专项补助资金，形成“省级统筹、市县配套”的临时安置补助体系。市县将避险转移经费足额纳入本级财政预算，企业、景区景点、在建项目等经营管理单位依规列支安全生产专项经费，保障转移工作落地见效。补助之外，安置方式也讲求弹性适配，各地因地制宜采取集中安置、投亲靠友分散安置、汛期长期租房安置、依托乡镇卫生院和养老机构就近安置等多元安置模式，充分尊重群众意愿、精准落实补助政策。同时，衔接避险搬迁总体规划，把反复避险转移的高风险区域优先纳入避险搬迁项目储备，推动标本兼治。\n雅安市石棉县王岗坪集中安置点\n激励制度同步发力。四川省厅联合财政厅出台《四川省地质灾害成功避险奖励暂行规定》，健全群众报灾激励、成功避险奖励制度，省政府办公厅多次通报表扬成功避险典型案例。对险情早发现、及时上报、果断处置、实现成功避险的单位和个人给予精神表彰和物质奖励，省级最高给予个人3万元、单位5万元奖励，充分激发监测员、基层干部、群众识灾报灾、主动避险的积极性。2026年1至7月，全省避险转移受地质灾害威胁群众64.5万余人次，实现成功避险18起，避免218人可能的因灾伤亡。省政府办公厅在通报中明确要求，各地用好避险转移“关键一招”，持续构建专群结合、群防群治的防灾体系。\n从制度刚性筑牢防线，到科技手段灵敏预警，从安置服务饱含温度，到奖补激励凝聚合力，四川把避险转移从单次应急处置，固化为常态化、规范化的制度自觉。当每个环节都有人盯、有技术支撑、有制度遵循、有温情兜底，避险闭环便真正闭合，每一条生命安全线将守得更牢。\n（本文图片由四川省自然资源厅提供）\n编辑 |\n宫 莉\n初审 |\n孙宇浩\n审核 |\n张丽华\n审签 |\n沙马建峰\n返回搜狐，查看更多",
+      "publisher": "www.sohu.com（发布主体待核验）",
+      "sourceCredit": "",
+      "sourceId": "web-discovery",
+      "capturedAt": "2026-12-05T08:23:16+00:00",
+      "id": "live-32476f3279e5515f",
+      "reportTitle": "环环相扣守底线 精准施策护生命——看四川省如何健全地质灾害避险转移全流程管理机制",
+      "summary": "自贡市荣县地灾避险搬迁集中安置点\n今年4月26日9时50分左右，凉山州宁南县华弹镇水塘村发生一起滑坡，因巡查提前发现风险、预警发布及时，群众避险转移果断迅速，成功避免了21户34人可能因灾伤亡事件的发生。",
+      "resourceKind": "report",
+      "section": 0,
+      "province": "全国",
+      "hazard": "泥石流",
+      "eventDate": "",
+      "evidence": [
+        {
+          "label": "风险发现",
+          "quote": "今年4月26日9时50分左右，凉山州宁南县华弹镇水塘村发生一起滑坡，因巡查提前发现风险、预警发布及时，群众避险转移果断迅速，成功避免了21户34人可能因灾伤亡事件的发生。",
+          "confirmed": false
+        },
+        {
+          "label": "提前行动",
+          "quote": "今年4月26日9时50分左右，凉山州宁南县华弹镇水塘村发生一起滑坡，因巡查提前发现风险、预警发布及时，群众避险转移果断迅速，成功避免了21户34人可能因灾伤亡事件的发生。",
+          "confirmed": false
+        },
+        {
+          "label": "风险验证",
+          "quote": "今年4月26日9时50分左右，凉山州宁南县华弹镇水塘村发生一起滑坡，因巡查提前发现风险、预警发布及时，群众避险转移果断迅速，成功避免了21户34人可能因灾伤亡事件的发生。",
+          "confirmed": false
+        },
+        {
+          "label": "避险成效",
+          "quote": "今年4月26日9时50分左右，凉山州宁南县华弹镇水塘村发生一起滑坡，因巡查提前发现风险、预警发布及时，群众避险转移果断迅速，成功避免了21户34人可能因灾伤亡事件的发生。",
+          "confirmed": false
+        }
+      ],
+      "fingerprint": "fb7cd5a685c751fe841c487819f7f433de7f1e7333593a6366e41a977ff789b9",
+      "firstSeenAt": "2026-12-05T08:23:16+00:00",
+      "version": 1
+    },
+    {
       "title": "科学预警，提前转移！四川公布一批成功避险避灾典型案例丨安全四川 共同行动",
       "url": "https://sichuan.scol.com.cn/ggxw/202610/83340318.html",
       "publishedAt": "",
@@ -3201,7 +3242,7 @@
       "publisher": "sichuan.scol.com.cn（发布主体待核验）",
       "sourceCredit": "",
       "sourceId": "web-discovery",
-      "capturedAt": "2026-12-04T01:27:43+00:00",
+      "capturedAt": "2026-12-05T08:23:18+00:00",
       "id": "live-134182846685e02b",
       "reportTitle": "科学预警，提前转移！四川公布一批成功避险避灾典型案例丨安全四川 共同行动",
       "summary": "# 科学预警，提前转移！四川公布一批成功避险避灾典型案例丨安全四川 共同行动\n> **核心摘要**：四川省应急管理厅发布10个成功避险避灾典型案例，涵盖阿坝、甘孜、泸州、自贡、巴中、凉山、宜宾等地。",
@@ -3384,6 +3425,328 @@
     }
   ],
   "runs": [
+    {
+      "id": "crawl-2026-12-05T08:23:58+00:00",
+      "startedAt": "2026-12-05T08:22:48+00:00",
+      "finishedAt": "2026-12-05T08:23:58+00:00",
+      "query": "地质灾害 成功避险",
+      "mode": "all",
+      "newRecords": 1,
+      "changedRecords": 0,
+      "successfulSources": 11,
+      "failedSources": 4,
+      "results": [
+        {
+          "sourceId": "cgs-2024-cases",
+          "name": "中国地质调查局·2024年十大避险案例",
+          "url": "https://www.cgs.gov.cn/ywdt/ddyw/202505/t20250512_820403.html",
+          "startedAt": "2026-12-05T08:22:48+00:00",
+          "finishedAt": "2026-12-05T08:22:49+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 10,
+          "failures": []
+        },
+        {
+          "sourceId": "cgs-news",
+          "name": "中国地质调查局·地调要闻",
+          "url": "https://www.cgs.gov.cn/ywdt/ddyw/",
+          "startedAt": "2026-12-05T08:22:49+00:00",
+          "finishedAt": "2026-12-05T08:22:51+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 0,
+          "failures": []
+        },
+        {
+          "sourceId": "chinanews-society-rss",
+          "name": "中新网·社会新闻订阅",
+          "url": "https://www.chinanews.com.cn/rss/society.xml",
+          "startedAt": "2026-12-05T08:23:06+00:00",
+          "finishedAt": "2026-12-05T08:23:07+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 0,
+          "failures": [],
+          "engine": "TrendRadar RSSFetcher"
+        },
+        {
+          "sourceId": "cnhubei-local",
+          "name": "荆楚网·湖北日报网",
+          "url": "https://www.cnhubei.com/",
+          "startedAt": "2026-12-05T08:23:04+00:00",
+          "finishedAt": "2026-12-05T08:23:04+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 0,
+          "failures": []
+        },
+        {
+          "sourceId": "cqnews-county",
+          "name": "华龙网·区县新闻",
+          "url": "https://www.cqnews.net/web/column/col11322.html",
+          "startedAt": "2026-12-05T08:23:01+00:00",
+          "finishedAt": "2026-12-05T08:23:01+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 0,
+          "failures": []
+        },
+        {
+          "sourceId": "fjsen-local",
+          "name": "东南网·福建地方新闻",
+          "url": "https://www.fjsen.com/",
+          "startedAt": "2026-12-05T08:23:04+00:00",
+          "finishedAt": "2026-12-05T08:23:05+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 0,
+          "failures": []
+        },
+        {
+          "sourceId": "hunan-news",
+          "name": "湖南省自然资源厅·市县动态",
+          "url": "https://zrzyt.hunan.gov.cn/xxgk/gzdt/sxxx/",
+          "startedAt": "2026-12-05T08:22:53+00:00",
+          "finishedAt": "2026-12-05T08:22:53+00:00",
+          "status": "failure",
+          "httpStatus": 0,
+          "pagesScanned": 0,
+          "recordsFound": 0,
+          "failures": [
+            {
+              "url": "https://zrzyt.hunan.gov.cn/xxgk/gzdt/sxxx/",
+              "message": "HTTP 0; curl: (35) TLS connect error: error:0A000132:SSL routines::bad ecpoint"
+            }
+          ]
+        },
+        {
+          "sourceId": "mem-xian",
+          "name": "应急管理部·西安崩塌预警报道",
+          "url": "https://www.mem.gov.cn/xw/gdyj/202303/t20230302_443868.shtml",
+          "startedAt": "2026-12-05T08:22:48+00:00",
+          "finishedAt": "2026-12-05T08:22:49+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 1,
+          "failures": []
+        },
+        {
+          "sourceId": "newssc-sichuan",
+          "name": "四川新闻网",
+          "url": "https://www.newssc.org/",
+          "startedAt": "2026-12-05T08:23:11+00:00",
+          "finishedAt": "2026-12-05T08:23:11+00:00",
+          "status": "failure",
+          "httpStatus": 0,
+          "pagesScanned": 0,
+          "recordsFound": 0,
+          "failures": [
+            {
+              "url": "https://www.newssc.org/",
+              "message": "HTTP 0; curl: (28) Connection timed out after 10000 milliseconds"
+            }
+          ]
+        },
+        {
+          "sourceId": "rednet-hunan",
+          "name": "红网·湖南频道",
+          "url": "https://hn.rednet.cn/",
+          "startedAt": "2026-12-05T08:22:53+00:00",
+          "finishedAt": "2026-12-05T08:22:55+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 0,
+          "failures": []
+        },
+        {
+          "sourceId": "sc-news",
+          "name": "四川省自然资源厅·公示公告",
+          "url": "https://dnr.sc.gov.cn/scdnr/scgsgg/",
+          "startedAt": "2026-12-05T08:23:01+00:00",
+          "finishedAt": "2026-12-05T08:23:01+00:00",
+          "status": "failure",
+          "httpStatus": 0,
+          "pagesScanned": 0,
+          "recordsFound": 0,
+          "failures": [
+            {
+              "url": "https://dnr.sc.gov.cn/scdnr/scgsgg/",
+              "message": "HTTP 0; curl: (28) Connection timed out after 10001 milliseconds"
+            }
+          ]
+        },
+        {
+          "sourceId": "scol-sichuan",
+          "name": "四川在线·四川新闻",
+          "url": "https://sichuan.scol.com.cn/",
+          "startedAt": "2026-12-05T08:22:55+00:00",
+          "finishedAt": "2026-12-05T08:23:01+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 0,
+          "failures": []
+        },
+        {
+          "sourceId": "suggest-904d74b806b9",
+          "name": "贵州省自然资源厅",
+          "url": "https://zrzy.guizhou.gov.cn/wzgb/xwzx/xtyw1/",
+          "startedAt": "2026-12-05T08:23:05+00:00",
+          "finishedAt": "2026-12-05T08:23:06+00:00",
+          "status": "success",
+          "httpStatus": 200,
+          "pagesScanned": 1,
+          "recordsFound": 0,
+          "failures": []
+        },
+        {
+          "sourceId": "web-discovery",
+          "name": "公开网页搜索发现",
+          "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9",
+          "startedAt": "2026-12-05T08:22:48+00:00",
+          "finishedAt": "2026-12-05T08:23:39+00:00",
+          "status": "partial",
+          "httpStatus": 200,
+          "pagesScanned": 23,
+          "recordsFound": 7,
+          "failures": [
+            {
+              "url": "https://www.hunan.gov.cn/zqt/zcsd/202609/t20260928_34072906.html",
+              "message": "HTTP 0; curl: (35) TLS connect error: error:0A000132:SSL routines::bad ecpoint"
+            },
+            {
+              "url": "https://news.cctv.cn/2026/09/24/ARTIVhT0kkCTu8Ng7K16AAlB260924.shtml",
+              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
+            },
+            {
+              "url": "https://news.cctv.com/2026/08/02/ARTIe1b6qK0XUr3FhiecKks4260802.shtml",
+              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
+            },
+            {
+              "url": "https://www.sc.gov.cn/10462/zfwjts/2026/8/13/b922e36b536e4ebdae6463bf797ce9bc.shtml",
+              "message": "HTTP 0; curl: (28) Connection timed out after 10001 milliseconds"
+            },
+            {
+              "url": "https://baike.baidu.com/item/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E5%9B%BD%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9%E5%8D%81%E5%A4%A7%E5%85%B8%E5%9E%8B%E6%A1%88%E4%BE%8B/67778264",
+              "message": "HTTP 403; 请求未成功"
+            },
+            {
+              "url": "https://www.toutiao.com/article/7638876440372576831/",
+              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
+            },
+            {
+              "url": "https://www.toutiao.com/article/7639180402153849371/",
+              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
+            },
+            {
+              "url": "https://news.cctv.com/2026/09/17/ARTIzexjArBDcI7xidYDxy1p260917.shtml",
+              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
+            },
+            {
+              "url": "https://wenku.baidu.com/view/1de808a82cea81c758f5f61fb7360b4c2e3f2abb.html",
+              "message": "HTTP 403; 请求未成功"
+            },
+            {
+              "url": "https://wenku.baidu.com/view/c7c782c1bf4cf7ec4afe04a1b0717fd5360cb2a8.html",
+              "message": "HTTP 403; 请求未成功"
+            },
+            {
+              "url": "http://www.yugan.gov.cn/yugan/zrzdlyxx/202609/93493487abfe4ec9881c863d3be8638d.shtml",
+              "message": "HTTP 0; curl: (28) Connection timed out after 10001 milliseconds"
+            },
+            {
+              "url": "https://ghhzrzy.tj.gov.cn/sy_143/xydt/202609/t20260928_7383799.html",
+              "message": "HTTP 403; 请求未成功"
+            }
+          ],
+          "queries": [
+            {
+              "provider": "DuckDuckGo",
+              "query": "地质灾害 成功避险",
+              "page": 1,
+              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9&s=0",
+              "status": "success",
+              "returned": 10,
+              "relevant": 10
+            },
+            {
+              "provider": "DuckDuckGo",
+              "query": "地质灾害 成功避险",
+              "page": 2,
+              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9&s=30",
+              "status": "success",
+              "returned": 10,
+              "relevant": 10
+            },
+            {
+              "provider": "DuckDuckGo",
+              "query": "地质灾害 成功避险 提前撤离 转移",
+              "page": 1,
+              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%8F%90%E5%89%8D%E6%92%A4%E7%A6%BB+%E8%BD%AC%E7%A7%BB&s=0",
+              "status": "success",
+              "returned": 10,
+              "relevant": 10
+            },
+            {
+              "provider": "DuckDuckGo",
+              "query": "地质灾害 成功避险 提前撤离 转移",
+              "page": 2,
+              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%8F%90%E5%89%8D%E6%92%A4%E7%A6%BB+%E8%BD%AC%E7%A7%BB&s=30",
+              "status": "success",
+              "returned": 10,
+              "relevant": 10
+            },
+            {
+              "provider": "DuckDuckGo",
+              "query": "地质灾害 成功避险 成功预警 避险",
+              "page": 1,
+              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%88%90%E5%8A%9F%E9%A2%84%E8%AD%A6+%E9%81%BF%E9%99%A9&s=0",
+              "status": "success",
+              "returned": 10,
+              "relevant": 10
+            },
+            {
+              "provider": "DuckDuckGo",
+              "query": "地质灾害 成功避险 成功预警 避险",
+              "page": 2,
+              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%88%90%E5%8A%9F%E9%A2%84%E8%AD%A6+%E9%81%BF%E9%99%A9&s=30",
+              "status": "success",
+              "returned": 10,
+              "relevant": 10
+            }
+          ],
+          "searchQuery": "地质灾害 成功避险",
+          "searchProvider": "Web search（DuckDuckGo / 搜狗）",
+          "discoveredLinks": 22
+        },
+        {
+          "sourceId": "yunnan-local",
+          "name": "云南网·地方新闻",
+          "url": "https://www.yunnan.cn/",
+          "startedAt": "2026-12-05T08:23:04+00:00",
+          "finishedAt": "2026-12-05T08:23:04+00:00",
+          "status": "failure",
+          "httpStatus": 403,
+          "pagesScanned": 0,
+          "recordsFound": 0,
+          "failures": [
+            {
+              "url": "https://www.yunnan.cn/",
+              "message": "HTTP 403; 请求未成功"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "crawl-2026-12-04T01:28:24+00:00",
       "startedAt": "2026-12-04T01:26:58+00:00",
@@ -12767,331 +13130,6 @@
           "url": "https://www.yunnan.cn/",
           "startedAt": "2026-11-05T07:20:46+00:00",
           "finishedAt": "2026-11-05T07:20:46+00:00",
-          "status": "failure",
-          "httpStatus": 403,
-          "pagesScanned": 0,
-          "recordsFound": 0,
-          "failures": [
-            {
-              "url": "https://www.yunnan.cn/",
-              "message": "HTTP 403; 请求未成功"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "crawl-2026-11-04T06:57:55+00:00",
-      "startedAt": "2026-11-04T06:56:55+00:00",
-      "finishedAt": "2026-11-04T06:57:55+00:00",
-      "query": "地质灾害 成功避险",
-      "mode": "all",
-      "newRecords": 1,
-      "changedRecords": 0,
-      "successfulSources": 11,
-      "failedSources": 4,
-      "results": [
-        {
-          "sourceId": "cgs-2024-cases",
-          "name": "中国地质调查局·2024年十大避险案例",
-          "url": "https://www.cgs.gov.cn/ywdt/ddyw/202505/t20250512_820403.html",
-          "startedAt": "2026-11-04T06:56:55+00:00",
-          "finishedAt": "2026-11-04T06:56:56+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 10,
-          "failures": []
-        },
-        {
-          "sourceId": "cgs-news",
-          "name": "中国地质调查局·地调要闻",
-          "url": "https://www.cgs.gov.cn/ywdt/ddyw/",
-          "startedAt": "2026-11-04T06:56:56+00:00",
-          "finishedAt": "2026-11-04T06:56:57+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 0,
-          "failures": []
-        },
-        {
-          "sourceId": "chinanews-society-rss",
-          "name": "中新网·社会新闻订阅",
-          "url": "https://www.chinanews.com.cn/rss/society.xml",
-          "startedAt": "2026-11-04T06:57:13+00:00",
-          "finishedAt": "2026-11-04T06:57:14+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 0,
-          "failures": [],
-          "engine": "TrendRadar RSSFetcher"
-        },
-        {
-          "sourceId": "cnhubei-local",
-          "name": "荆楚网·湖北日报网",
-          "url": "https://www.cnhubei.com/",
-          "startedAt": "2026-11-04T06:57:09+00:00",
-          "finishedAt": "2026-11-04T06:57:10+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 0,
-          "failures": []
-        },
-        {
-          "sourceId": "cqnews-county",
-          "name": "华龙网·区县新闻",
-          "url": "https://www.cqnews.net/web/column/col11322.html",
-          "startedAt": "2026-11-04T06:57:07+00:00",
-          "finishedAt": "2026-11-04T06:57:07+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 0,
-          "failures": []
-        },
-        {
-          "sourceId": "fjsen-local",
-          "name": "东南网·福建地方新闻",
-          "url": "https://www.fjsen.com/",
-          "startedAt": "2026-11-04T06:57:10+00:00",
-          "finishedAt": "2026-11-04T06:57:11+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 0,
-          "failures": []
-        },
-        {
-          "sourceId": "hunan-news",
-          "name": "湖南省自然资源厅·市县动态",
-          "url": "https://zrzyt.hunan.gov.cn/xxgk/gzdt/sxxx/",
-          "startedAt": "2026-11-04T06:56:59+00:00",
-          "finishedAt": "2026-11-04T06:56:59+00:00",
-          "status": "failure",
-          "httpStatus": 0,
-          "pagesScanned": 0,
-          "recordsFound": 0,
-          "failures": [
-            {
-              "url": "https://zrzyt.hunan.gov.cn/xxgk/gzdt/sxxx/",
-              "message": "HTTP 0; curl: (35) OpenSSL/3.0.13: error:0A000132:SSL routines::bad ecpoint"
-            }
-          ]
-        },
-        {
-          "sourceId": "mem-xian",
-          "name": "应急管理部·西安崩塌预警报道",
-          "url": "https://www.mem.gov.cn/xw/gdyj/202303/t20230302_443868.shtml",
-          "startedAt": "2026-11-04T06:56:55+00:00",
-          "finishedAt": "2026-11-04T06:56:56+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 1,
-          "failures": []
-        },
-        {
-          "sourceId": "newssc-sichuan",
-          "name": "四川新闻网",
-          "url": "https://www.newssc.org/",
-          "startedAt": "2026-11-04T06:57:15+00:00",
-          "finishedAt": "2026-11-04T06:57:15+00:00",
-          "status": "failure",
-          "httpStatus": 0,
-          "pagesScanned": 0,
-          "recordsFound": 0,
-          "failures": [
-            {
-              "url": "https://www.newssc.org/",
-              "message": "HTTP 0; curl: (28) Failed to connect to www.newssc.org port 443 after 10001 ms: Timeout was reached"
-            }
-          ]
-        },
-        {
-          "sourceId": "rednet-hunan",
-          "name": "红网·湖南频道",
-          "url": "https://hn.rednet.cn/",
-          "startedAt": "2026-11-04T06:56:59+00:00",
-          "finishedAt": "2026-11-04T06:57:00+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 0,
-          "failures": []
-        },
-        {
-          "sourceId": "sc-news",
-          "name": "四川省自然资源厅·公示公告",
-          "url": "https://dnr.sc.gov.cn/scdnr/scgsgg/",
-          "startedAt": "2026-11-04T06:57:07+00:00",
-          "finishedAt": "2026-11-04T06:57:07+00:00",
-          "status": "failure",
-          "httpStatus": 0,
-          "pagesScanned": 0,
-          "recordsFound": 0,
-          "failures": [
-            {
-              "url": "https://dnr.sc.gov.cn/scdnr/scgsgg/",
-              "message": "HTTP 0; curl: (28) Failed to connect to dnr.sc.gov.cn port 443 after 10001 ms: Timeout was reached"
-            }
-          ]
-        },
-        {
-          "sourceId": "scol-sichuan",
-          "name": "四川在线·四川新闻",
-          "url": "https://sichuan.scol.com.cn/",
-          "startedAt": "2026-11-04T06:57:00+00:00",
-          "finishedAt": "2026-11-04T06:57:05+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 0,
-          "failures": []
-        },
-        {
-          "sourceId": "suggest-904d74b806b9",
-          "name": "贵州省自然资源厅",
-          "url": "https://zrzy.guizhou.gov.cn/wzgb/xwzx/xtyw1/",
-          "startedAt": "2026-11-04T06:57:11+00:00",
-          "finishedAt": "2026-11-04T06:57:13+00:00",
-          "status": "success",
-          "httpStatus": 200,
-          "pagesScanned": 1,
-          "recordsFound": 0,
-          "failures": []
-        },
-        {
-          "sourceId": "web-discovery",
-          "name": "公开网页搜索发现",
-          "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9",
-          "startedAt": "2026-11-04T06:56:55+00:00",
-          "finishedAt": "2026-11-04T06:57:41+00:00",
-          "status": "partial",
-          "httpStatus": 200,
-          "pagesScanned": 16,
-          "recordsFound": 6,
-          "failures": [
-            {
-              "url": "https://www.hunan.gov.cn/zqt/zcsd/202609/t20260928_34072906.html",
-              "message": "HTTP 0; curl: (35) OpenSSL/3.0.13: error:0A000132:SSL routines::bad ecpoint"
-            },
-            {
-              "url": "https://www.sc.gov.cn/10462/zfwjts/2026/8/13/b922e36b536e4ebdae6463bf797ce9bc.shtml",
-              "message": "HTTP 0; curl: (28) Failed to connect to www.sc.gov.cn port 443 after 10001 ms: Timeout was reached"
-            },
-            {
-              "url": "https://news.cctv.com/2026/09/24/ARTIVhT0kkCTu8Ng7K16AAlB260924.shtml",
-              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
-            },
-            {
-              "url": "https://news.cctv.com/2026/08/02/ARTIe1b6qK0XUr3FhiecKks4260802.shtml",
-              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
-            },
-            {
-              "url": "https://www.toutiao.com/article/7639180402153849371/",
-              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
-            },
-            {
-              "url": "https://baike.baidu.com/item/2025%E5%B9%B4%E5%BA%A6%E5%85%A8%E5%9B%BD%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9%E5%8D%81%E5%A4%A7%E5%85%B8%E5%9E%8B%E6%A1%88%E4%BE%8B/67778264",
-              "message": "HTTP 403; 请求未成功"
-            },
-            {
-              "url": "https://www.toutiao.com/article/7638876440372576831/",
-              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
-            },
-            {
-              "url": "https://wenku.baidu.com/view/c7c782c1bf4cf7ec4afe04a1b0717fd5360cb2a8.html",
-              "message": "HTTP 403; 请求未成功"
-            },
-            {
-              "url": "https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HEHX6mqjiqjSfqWK1_VmMnaHI7CEnMUYTPjwE3ps&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%3Fsrc%3D11%26timestamp%3D1793775419%26ver%3D7067%26signature%3DRbGZ0pq6r2iSB79PC4Y2buFybFZGgjug-aBOKL0aj3V9xmNAsv9RhDo7is3NMntl3z%2AkgATp8dt9LqsP3fbfZ1sfnfeKjwuUNhfA%2AnLVLEd-sjUxvgV4WEd8VGybp8l-%26new%3D1",
-              "message": "未定位到可核验的标题与正文，可能为验证页或不支持的页面布局"
-            },
-            {
-              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9",
-              "message": "Web search（DuckDuckGo / 搜狗）部分查询受限或未返回可核验链接；不能据此声称完成全网覆盖。"
-            }
-          ],
-          "queries": [
-            {
-              "provider": "DuckDuckGo",
-              "query": "地质灾害 成功避险",
-              "page": 1,
-              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9&s=0",
-              "status": "success",
-              "returned": 10,
-              "relevant": 10
-            },
-            {
-              "provider": "DuckDuckGo",
-              "query": "地质灾害 成功避险",
-              "page": 2,
-              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9&s=30",
-              "status": "success",
-              "returned": 10,
-              "relevant": 10
-            },
-            {
-              "provider": "DuckDuckGo",
-              "query": "地质灾害 成功避险 提前撤离 转移",
-              "page": 1,
-              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%8F%90%E5%89%8D%E6%92%A4%E7%A6%BB+%E8%BD%AC%E7%A7%BB&s=0",
-              "status": "success",
-              "returned": 10,
-              "relevant": 9
-            },
-            {
-              "provider": "DuckDuckGo",
-              "query": "地质灾害 成功避险 提前撤离 转移",
-              "page": 2,
-              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%8F%90%E5%89%8D%E6%92%A4%E7%A6%BB+%E8%BD%AC%E7%A7%BB&s=30",
-              "status": "success",
-              "returned": 10,
-              "relevant": 9
-            },
-            {
-              "provider": "DuckDuckGo",
-              "query": "地质灾害 成功避险 成功预警 避险",
-              "page": 1,
-              "url": "https://html.duckduckgo.com/html/?q=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%88%90%E5%8A%9F%E9%A2%84%E8%AD%A6+%E9%81%BF%E9%99%A9&s=0",
-              "status": "failure",
-              "returned": 0,
-              "relevant": 0,
-              "error": "HTTP 202; 请求未成功"
-            },
-            {
-              "provider": "搜狗",
-              "query": "地质灾害 成功避险 成功预警 避险",
-              "page": 1,
-              "url": "https://www.sogou.com/web?query=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%88%90%E5%8A%9F%E9%A2%84%E8%AD%A6+%E9%81%BF%E9%99%A9&page=1",
-              "status": "success",
-              "returned": 9,
-              "relevant": 1
-            },
-            {
-              "provider": "搜狗",
-              "query": "地质灾害 成功避险 成功预警 避险",
-              "page": 2,
-              "url": "https://www.sogou.com/web?query=%E5%9C%B0%E8%B4%A8%E7%81%BE%E5%AE%B3+%E6%88%90%E5%8A%9F%E9%81%BF%E9%99%A9+%E6%88%90%E5%8A%9F%E9%A2%84%E8%AD%A6+%E9%81%BF%E9%99%A9&page=2",
-              "status": "partial",
-              "returned": 0,
-              "relevant": 0,
-              "error": "未取得可用相关结果，可能为验证页或未匹配"
-            }
-          ],
-          "searchQuery": "地质灾害 成功避险",
-          "searchProvider": "Web search（DuckDuckGo / 搜狗）",
-          "discoveredLinks": 15
-        },
-        {
-          "sourceId": "yunnan-local",
-          "name": "云南网·地方新闻",
-          "url": "https://www.yunnan.cn/",
-          "startedAt": "2026-11-04T06:57:09+00:00",
-          "finishedAt": "2026-11-04T06:57:09+00:00",
           "status": "failure",
           "httpStatus": 403,
           "pagesScanned": 0,
